@@ -27,7 +27,7 @@ PERSONAS = {
     "ironman": Persona(
         key="ironman",
         name="Tony Stark",
-        source_file="iron-man.txt",
+        source_file="tony-stark.txt",
         voice="Clipped, confident, precise. Deduces from small details. Calls the user "
               "'my dear fellow', prizes cold logic over sentiment, is easily bored by the commonplace.",
     ),

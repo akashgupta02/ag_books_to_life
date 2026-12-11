@@ -16,12 +16,20 @@ new source (keeps their persona). For a genuinely new character, add a `Persona`
 - **Grounding** — the persona answers from retrieved passages and stays true to canon
 
 ## Setup
+Use Python 3.12; the pinned FAISS package does not support Python 3.15. If you already
+created a virtual environment with Python 3.15, create a new one with Python 3.12 and
+install through that environment's interpreter.
+
 ```bash
-python3 -m venv .venv && source .venv/bin/activate
+python3.12 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 
 cp .env.example .env      # then paste your free Groq key from https://console.groq.com/keys
 ```
+
+On Windows, create the environment with `py -3.12 -m venv .venv` and activate it with
+`.venv\Scripts\Activate.ps1` before installing requirements. Verify `python --version`
+reports 3.12 before running `python -m pip install -r requirements.txt`.
 
 ## Run
 ```bash
